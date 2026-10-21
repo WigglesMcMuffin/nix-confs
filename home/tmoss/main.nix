@@ -13,6 +13,7 @@ in {
       ripgrep
       go-task
       eza
+      yubioath-flutter
     ];
 
     dotfiles = config.lib.file.mkOutOfStoreSymlink config.home.mutableFile."dotfiles".path;
