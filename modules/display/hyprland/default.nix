@@ -7,9 +7,9 @@
   ];
 
   programs = {
-    uwsm.enable              = true;
+    uwsm.enable              = false;
     hyprland.enable          = true;
-    hyprland.withUWSM        = true;
+    hyprland.withUWSM        = false;
     hyprland.xwayland.enable = true;
   };
 

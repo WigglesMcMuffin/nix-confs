@@ -3,7 +3,7 @@
   pkgs-stable,
   inputs,
   ...
-}: 
+}:
 let
   currentDir = ./.; # Allow submodules to reference module context
 in {
@@ -18,5 +18,6 @@ in {
     ../../modules/display/hyprland
     ../../modules/display/plasma
     ./configuration.nix
+    ./npins-nixpkgs.nix
   ];
 }

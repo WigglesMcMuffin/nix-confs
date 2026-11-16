@@ -8,9 +8,10 @@
     };
     firewall.enable = false;
     nameservers = [
-      "9.9.9.9"
       "1.1.1.2"
+      "9.9.9.9"
       "8.8.8.8"
+      # TODO: Remove and/or modularize this (for people not on comcast)
       "75.75.75.75"
     ];
   };

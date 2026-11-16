@@ -3,13 +3,19 @@ version: '3'
 tasks:
   nix:build:
     cmds:
-      - sudo nixos-rebuild switch --flake ".#kea"
+      #- sudo nixos-rebuild switch --flake ".#kea"
+      - nh os switch -f default.nix kea.system
+      - nh home switch -f default.nix kea.home
 
   nix:remote:*:
     vars:
       HOST: '{{ index .MATCH 0}}'
     cmds:
       - NIX_SSHOPTS="-i ~/.ssh/id_rsa" nixos-rebuild switch --flake ".#{{.HOST}}" --target-host="root@{{.HOST}}"
+
+  nix:npins:update:
+    cmds:
+      - npins update
 
   nix:flake:update:
     cmds:

@@ -73,6 +73,7 @@
       "steam-original"
       "steam-unwrapped"
       "steam-run"
+      "google-chrome"
   ];
 
   environment = let
@@ -98,6 +99,8 @@
       clipse
       element-desktop
       npins
+      google-chrome
+      wineWow64Packages.waylandFull
     ];
   in {
     systemPackages = stable ++ unstable;
