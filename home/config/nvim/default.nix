@@ -35,6 +35,9 @@
       gopls
       delve
 
+      #Nix
+      nil
+
       #Python
       ruff
       python313Packages.python-lsp-server
