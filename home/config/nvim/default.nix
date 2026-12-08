@@ -62,6 +62,7 @@
     file = {
       ".config/nvim/lazy-lock.json".source = "${dotfiles}/nvim/lazy.lock";
       ".config/nvim/lua".source = "${dotfiles}/nvim/lua";
+      ".config/nvim/lsp".source = "${dotfiles}/nvim/lsp";
     };
   };
 }
